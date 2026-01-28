@@ -1,0 +1,20 @@
+.blade-runner-gutter-icon {
+    cursor: pointer;
+    opacity: 0.6;
+    transition: opacity 0.2s ease-in-out, transform 0.2s ease-in-out;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2px; /* Added for better spacing */
+}
+
+.blade-runner-gutter-icon:hover {
+    opacity: 1;
+    background-color: var(--background-modifier-hover);
+    border-radius: 4px;
+}
+
+.blade-runner-gutter-icon.success {
+    transform: scale(1.2);
+    color: var(--color-green);
+}

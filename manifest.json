@@ -1,0 +1,10 @@
+{
+	"id": "blade-runner-v2",
+	"name": "Blade Runner V2",
+	"version": "1.0.1",
+	"minAppVersion": "1.5.0",
+	"description": "A dual-mode command execution plugin. Run commands interactively in Zellij or in the background to capture output.",
+	"author": "asdf",
+	"authorUrl": "asdf.com",
+	"isDesktopOnly": true
+}

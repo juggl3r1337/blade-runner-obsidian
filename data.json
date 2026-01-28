@@ -1,0 +1,7 @@
+{
+  "runHotkey": "Ctrl+Enter",
+  "pasteHotkey": "Ctrl+Shift+V",
+  "largeOutputLineLimit": 100,
+  "zellijSessionName": "triangular-megalodon",
+  "enableGutterIcons": true
+}
